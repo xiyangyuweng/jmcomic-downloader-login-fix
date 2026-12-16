@@ -1,5 +1,7 @@
 # JMComic Downloader 登录修复版
 
+原作者为 [lanyeeee](https://github.com/lanyeeee)，原项目为 [JMComic Downloader](https://github.com/lanyeeee/jmcomic-downloader)。
+
 这是基于 [lanyeeee/jmcomic-downloader v0.18.0](https://github.com/lanyeeee/jmcomic-downloader/releases/tag/v0.18.0) 的**非官方 Windows x64 修复版**。原项目采用 MIT 许可证，保留了原作者版权声明及完整许可证。官方发布包请从上游 Release 获取。
 
 ## 为什么要修改
